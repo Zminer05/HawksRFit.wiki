@@ -46,7 +46,7 @@ Our Team is using Slack. The name of our channel is "PeakedInCollege".
 * Web Application
 
 # Implementing Technologies
-* **ServerSidee-** MySQL
+* **ServerSidee-** Postgresql
 
 * **Front-End-** React.js, TypeScript, Next.js, Tailwind.css
 
@@ -54,4 +54,4 @@ Our Team is using Slack. The name of our channel is "PeakedInCollege".
 
 # User Roles
 * **UNCW Student**
-* **Admin(maybe)**
+* **Admin**
